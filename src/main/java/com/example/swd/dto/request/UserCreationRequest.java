@@ -21,7 +21,6 @@ public class UserCreationRequest {
     String phone;
     String email;
     String address;
-
     LocalDate dob;
     List<String> roles;
 }

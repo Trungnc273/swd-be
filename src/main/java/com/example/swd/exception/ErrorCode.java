@@ -13,6 +13,7 @@ public enum ErrorCode {
     NOT_FOUND(1004, "Not Found", HttpStatus.NOT_FOUND),
     UNAUTHENTICATED(1005, "Unauthenticated", HttpStatus.UNAUTHORIZED),
     UNAUTHORIZED(1006, "You do not have permission", HttpStatus.FORBIDDEN),
+    CATEGORY_EXISTED(1007, "Category already existed", HttpStatus.BAD_REQUEST),
     ;
     private int code;
     private String message;
